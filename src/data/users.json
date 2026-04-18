@@ -1,0 +1,89 @@
+[
+  {
+    "userName": "Admin",
+    "userType": "admin",
+    "password": "1234",
+    "email": "admin@test.com",
+    "language": "English",
+    "address": "Pune",
+    "standard": "",
+    "subjects": []
+  },
+
+  {
+    "userName": "Rahul Sharma",
+    "userType": "student",
+    "password": "1234",
+    "email": "rahul@test.com",
+    "language": "English",
+    "address": "Mumbai",
+    "standard": "10th",
+    "subjects": ["Maths", "Science", "English"]
+  },
+
+  {
+    "userName": "Anjali Mehta",
+    "userType": "student",
+    "password": "1234",
+    "email": "anjali@test.com",
+    "language": "German",
+    "address": "Delhi",
+    "standard": "9th",
+    "subjects": ["History", "Geography"]
+  },
+
+  {
+    "userName": "Vikram Patel",
+    "userType": "student",
+    "password": "1234",
+    "email": "vikram@test.com",
+    "language": "English",
+    "address": "Ahmedabad",
+    "standard": "8th",
+    "subjects": ["Science", "Maths"]
+  },
+
+  {
+    "userName": "Sneha Iyer",
+    "userType": "student",
+    "password": "1234",
+    "email": "sneha@test.com",
+    "language": "English",
+    "address": "Chennai",
+    "standard": "7th",
+    "subjects": ["English", "History"]
+  },
+
+  {
+    "userName": "Aman Verma",
+    "userType": "student",
+    "password": "1234",
+    "email": "aman@test.com",
+    "language": "German",
+    "address": "Lucknow",
+    "standard": "6th",
+    "subjects": ["Maths", "Science"]
+  },
+
+  {
+    "userName": "Neha Singh",
+    "userType": "student",
+    "password": "1234",
+    "email": "neha@test.com",
+    "language": "English",
+    "address": "Kolkata",
+    "standard": "10th",
+    "subjects": ["Biology", "Science", "Maths"]
+  },
+
+  {
+    "userName": "Rohan Aglawe",
+    "userType": "student",
+    "password": "1234",
+    "email": "rohan@test.com",
+    "language": "German",
+    "address": "Pune",
+    "standard": "9th",
+    "subjects": ["Geography", "History", "English"]
+  }
+]
